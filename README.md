@@ -1,8 +1,7 @@
 # Trabajo Práctico N° 3 — Simulación Basada en Agentes (ABS)
 
 **Universidad Católica Boliviana "San Pablo"** · Facultad de Ingeniería · Ingeniería de Sistemas
-**Autora:** Dayana
-
+**Autor:** Jose
 Repositorio con los siete modelos del TP N° 3, implementados en **NetLogo** y, cuando el enunciado lo pide, analizados con **Python** (`pandas` + `matplotlib`) a partir de experimentos de **BehaviorSpace**.
 
 ## Índice
